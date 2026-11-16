@@ -7,7 +7,7 @@
 
 I architect revenue-grade microservices and local-first AI infrastructure — and run both in production.
 
-[Website](https://marcusnavarrogabrich.com) · [Case studies](https://marcusnavarrogabrich.com/projects/) · [Research](https://marcusnavarrogabrich.com/research) · [CV](https://marcusnavarrogabrich.com/cv/) · [LinkedIn](https://www.linkedin.com/in/marcusgabrich) · [Email](mailto:marcusnggg@gmail.com)
+[Website](https://marcusnavarrogabrich.com) · [Case studies](https://marcusnavarrogabrich.com/projects/) · [Research](https://marcusnavarrogabrich.com/research/) · [CV](https://marcusnavarrogabrich.com/cv/) · [LinkedIn](https://www.linkedin.com/in/marcusnavarrogabrich/) · [Email](mailto:marcusnggg@gmail.com)
 
 </div>
 
@@ -17,7 +17,7 @@ I architect revenue-grade microservices and local-first AI infrastructure — an
 
 **Revenue-critical backend systems.** Eight NestJS microservices on managed containers + PostgreSQL 15, ingesting webhooks from 89 ad and checkout platforms. Money is handled as fixed-point strings, never floats — decimal drift in financial aggregates is not a rounding problem, it is a trust problem. Webhooks are acknowledged immediately and processed asynchronously, with dead-letter queues and progressive retry windows rather than silent loss.
 
-**Calibrated decision layers.** Models that answer typed questions with probabilities instead of writing prose, so autonomous code can threshold, escalate or abstain. Everything is gated on Expected Calibration Error against a pre-registered bar — and the configurations that fail are published as failures. → [S.A.C.I.](https://marcusnavarrogabrich.com/saci/) · [benchmark](https://marcusnavarrogabrich.com/benchmark/)
+**Calibrated decision layers.** Models that answer typed questions with probabilities instead of writing prose, so autonomous code can threshold, escalate or abstain. Everything is gated on Expected Calibration Error against a pre-registered bar — and the configurations that fail are published as failures. → [S.A.C.I.](https://marcusnavarrogabrich.com/projects/calibrated-decision-layers/saci/) · [benchmark](https://marcusnavarrogabrich.com/projects/local-ai-platform/benchmarks/)
 
 **Quantitative systems.** Automated execution and market monitoring (Python / MQL5) with programmed risk-containment locks, designed to run unattended.
 
@@ -27,8 +27,8 @@ I architect revenue-grade microservices and local-first AI infrastructure — an
 |---|---|---|
 | **RoiGenius** | Revenue attribution SaaS — 8 microservices, 89 integrated platforms, fixed-point money handling | [roigenius](https://marcusnavarrogabrich.com/projects/roigenius/) |
 | **Local-first AI platform** | Self-hosted model serving, cost-based routing, bi-temporal memory (750k+ observations), deterministic agent governance | [local-ai-platform](https://marcusnavarrogabrich.com/projects/local-ai-platform/) |
-| **S.A.C.I.** | Decision layer: typed questions → calibrated probabilities, pre-registered ECE bars, rejected results published as rejected | [saci](https://marcusnavarrogabrich.com/saci/) |
-| **LLM benchmark** | 57 tasks / 12 domains, five verification methods, capacity verdicts that refuse to run unmeasured configurations | [benchmark](https://marcusnavarrogabrich.com/benchmark/) |
+| **S.A.C.I.** | Decision layer: typed questions → calibrated probabilities, pre-registered ECE bars, rejected results published as rejected | [saci](https://marcusnavarrogabrich.com/projects/calibrated-decision-layers/saci/) |
+| **LLM benchmark** | 57 tasks / 12 domains, five verification methods, capacity verdicts that refuse to run unmeasured configurations | [benchmark](https://marcusnavarrogabrich.com/projects/local-ai-platform/benchmarks/) |
 | **Quantum-classical NNs for CRISPR** | Peer-reviewed at WSCAD 2024 — hybrid architectures for genomic regression | [crispr-quantum](https://marcusnavarrogabrich.com/projects/crispr-quantum/) |
 | **Discount Leverage** | Discount personalisation as a multi-armed bandit — **3rd place overall**, ABI AcademyHack Ambev | [discount-leverage](https://marcusnavarrogabrich.com/projects/discount-leverage/) · [repo](https://github.com/marcusng8/Discount-Leverage) |
 | **Unattended trading systems** | Execution + market monitoring built to run with nobody watching | [trading-systems](https://marcusnavarrogabrich.com/projects/trading-systems/) |
@@ -50,11 +50,11 @@ The case studies include what did not work — the clustering-only version of Di
 
 - **Tech Lead, Principal Systems Architect & General Manager (Interim CEO)** — RoiGenius
 - **Technology consultant** — Assiny (checkout & payments)
-- **S.A.C.I.** — reinforcement stage + domain benchmark in progress
+- **Research** — a pre-registered study of hybrid quantum-classical networks, stage by stage, and a paper on when a calibrated decision layer is worth using · [where each stands](https://marcusnavarrogabrich.com/research/)
 
 ### Stack
 
-`TypeScript` · `NestJS` · `PostgreSQL` · `Redis` · `React` · `Python` · `Docker` · `Google Cloud` · `Cloudflare Workers` · `MQL5`
+`TypeScript` · `NestJS` · `PostgreSQL` · `React` · `Python` · `Docker` · `Google Cloud` · `Cloudflare Workers` · `MQL5`
 
 ### Languages
 
@@ -71,7 +71,7 @@ The case studies include what did not work — the clustering-only version of Di
 
 ### Note on this profile
 
-**3,683 commits in the last 365 days across public and private repositories (244 active days)** — measured at build time from every active working tree, not just what GitHub's public graph shows. Most of my work lives in private repositories, so the public contribution graph understates the real volume — the [case studies](https://marcusnavarrogabrich.com/projects/) are where the work is actually documented, and the contribution graph on this site renders the public + private aggregate. Aggregate engineering telemetry — tokens processed, calls made, latency — is published at [activity](https://marcusnavarrogabrich.com/activity/). What I deliberately do not publish: hardware, network topology and infrastructure details.
+**Most of a year of commits is in private repositories.** The [activity page](https://marcusnavarrogabrich.com/activity/) counts them every day, from every active working tree; a number printed here would be stale within a week. Most of my work lives in private repositories, so the public contribution graph understates the real volume — the [case studies](https://marcusnavarrogabrich.com/projects/) are where the work is actually documented, and the contribution graph on this site renders the public + private aggregate. Aggregate engineering telemetry — tokens processed, calls made, latency — is published at [activity](https://marcusnavarrogabrich.com/activity/). What I deliberately do not publish: hardware, network topology and infrastructure details.
 
 ---
 
