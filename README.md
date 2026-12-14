@@ -1,13 +1,18 @@
 <div align="center">
 
-<img src="https://marcusnavarrogabrich.com/og.png" alt="Marcus N. Gabrich — Systems Architect, Tech Lead" width="800" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://marcusnavarrogabrich.com/og.png" />
+  <source media="(prefers-color-scheme: light)" srcset="https://marcusnavarrogabrich.com/og.png" />
+  <img src="https://marcusnavarrogabrich.com/og.png" alt="Marcus Navarro Gabrich — Systems Architect, Tech Lead, Computer Scientist" width="800" />
+</picture>
 
-**Marcus Navarro Gabrich**
+# Marcus Navarro Gabrich
+
 **Systems Architect · Tech Lead · Computer Scientist**
 
 I architect revenue-grade microservices and local-first AI infrastructure — and run both in production.
 
-[Website](https://marcusnavarrogabrich.com) · [Case studies](https://marcusnavarrogabrich.com/projects/) · [Research](https://marcusnavarrogabrich.com/research/) · [CV](https://marcusnavarrogabrich.com/cv/) · [LinkedIn](https://www.linkedin.com/in/marcusnavarrogabrich/) · [Email](mailto:marcusnggg@gmail.com)
+[Website](https://marcusnavarrogabrich.com) · [Case studies](https://marcusnavarrogabrich.com/projects/) · [Research](https://marcusnavarrogabrich.com/research/) · [Activity](https://marcusnavarrogabrich.com/activity/) · [CV](https://marcusnavarrogabrich.com/cv/) · [LinkedIn](https://www.linkedin.com/in/marcusnavarrogabrich/) · [Email](mailto:marcusnggg@gmail.com)
 
 </div>
 
@@ -23,13 +28,13 @@ I architect revenue-grade microservices and local-first AI infrastructure — an
 
 ### Selected work — every project has a written case study
 
-| Project | What it is | Case study |
+| Project | Outcome & scope | Case study |
 |---|---|---|
 | **RoiGenius** | Revenue attribution SaaS — 8 microservices, 89 integrated platforms, fixed-point money handling | [roigenius](https://marcusnavarrogabrich.com/projects/roigenius/) |
 | **Local-first AI platform** | Self-hosted model serving, cost-based routing, bi-temporal memory (750k+ observations), deterministic agent governance | [local-ai-platform](https://marcusnavarrogabrich.com/projects/local-ai-platform/) |
 | **S.A.C.I.** | Decision layer: typed questions → calibrated probabilities, pre-registered ECE bars, rejected results published as rejected | [saci](https://marcusnavarrogabrich.com/projects/calibrated-decision-layers/saci/) |
 | **LLM benchmark** | 57 tasks / 12 domains, five verification methods, capacity verdicts that refuse to run unmeasured configurations | [benchmark](https://marcusnavarrogabrich.com/projects/local-ai-platform/benchmarks/) |
-| **Quantum-classical NNs for CRISPR** | Peer-reviewed at WSCAD 2024 — hybrid architectures for genomic regression | [crispr-quantum](https://marcusnavarrogabrich.com/projects/crispr-quantum/) |
+| **Quantum-classical NNs for CRISPR** | Published at SSCAD 2024 (SBC) — hybrid architectures for genomic regression | [crispr-quantum](https://marcusnavarrogabrich.com/projects/crispr-quantum/) |
 | **Discount Leverage** | Discount personalisation as a multi-armed bandit — **3rd place overall**, ABI AcademyHack Ambev | [discount-leverage](https://marcusnavarrogabrich.com/projects/discount-leverage/) · [repo](https://github.com/marcusng8/Discount-Leverage) |
 | **Unattended trading systems** | Execution + market monitoring built to run with nobody watching | [trading-systems](https://marcusnavarrogabrich.com/projects/trading-systems/) |
 
@@ -54,7 +59,9 @@ The case studies include what did not work — the clustering-only version of Di
 
 ### Stack
 
-`TypeScript` · `NestJS` · `PostgreSQL` · `React` · `Python` · `Docker` · `Google Cloud` · `Cloudflare Workers` · `MQL5`
+- **Backend & Cloud:** `TypeScript` · `NestJS` · `PostgreSQL` · `Docker` · `Google Cloud`
+- **Frontend & Edge:** `React` · `Cloudflare Workers`
+- **AI, Quant & Systems:** `Python` · `MQL5`
 
 ### Languages
 
@@ -64,14 +71,14 @@ The case studies include what did not work — the clustering-only version of Di
 
 ### Recognition
 
-- **WSCAD 2024** — peer-reviewed publication (HPC / quantum computing), 23 Oct 2024 · [paper](https://www.researchgate.net/publication/385262111_Analise_de_Redes_Neurais_para_CRISPR_Uma_Abordagem_com_Computacao_Quantica)
+- **SSCAD 2024** — SBC proceedings publication (HPC / quantum computing), 23 Oct 2024 · [paper](https://www.researchgate.net/publication/385262111_Analise_de_Redes_Neurais_para_CRISPR_Uma_Abordagem_com_Computacao_Quantica)
 - **ABI AcademyHack Ambev 2021** — 3rd place overall, national hackathon
 - **PUC Minas** — BSc Computer Science, GPA 84.16 · Class President (2021–2022)
 - **EPITA Paris** — international exchange, semester average 15.52/20 (Honors)
 
 ### Note on this profile
 
-**Most of a year of commits is in private repositories.** The [activity page](https://marcusnavarrogabrich.com/activity/) counts them every day, from every active working tree; a number printed here would be stale within a week. Most of my work lives in private repositories, so the public contribution graph understates the real volume — the [case studies](https://marcusnavarrogabrich.com/projects/) are where the work is actually documented, and the contribution graph on this site renders the public + private aggregate. Aggregate engineering telemetry — tokens processed, calls made, latency — is published at [activity](https://marcusnavarrogabrich.com/activity/). What I deliberately do not publish: hardware, network topology and infrastructure details.
+Most of my engineering work lives in private repositories, so the public contribution graph understates the real volume. Live aggregate engineering telemetry and the combined contribution graph are published daily at [marcusnavarrogabrich.com/activity](https://marcusnavarrogabrich.com/activity/), and full technical write-ups live in [case studies](https://marcusnavarrogabrich.com/projects/). Hardware, network topology, and internal infrastructure details are deliberately omitted.
 
 ---
 
