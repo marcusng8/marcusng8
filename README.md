@@ -45,11 +45,6 @@ The case studies include what did not work — the clustering-only version of Di
 | Repository | Purpose |
 |---|---|
 | [Discount-Leverage](https://github.com/marcusng8/Discount-Leverage) | Hackathon-winning consumer profiling + bandit-based discount recommendation (K-means, multi-armed bandits) |
-| [ml-engineer-capstone](https://github.com/marcusng8/ml-engineer-capstone) | Udacity ML Engineer nanodegree capstone |
-| [TrabalhoPAAFinal](https://github.com/marcusng8/TrabalhoPAAFinal) | Algorithms design & analysis course project |
-| [Sistemas-Inteligentes](https://github.com/marcusng8/Sistemas-Inteligentes) | Intelligent systems coursework — AI/ML academic projects |
-| [AEDII](https://github.com/marcusng8/AEDII) · [Reg-Bank](https://github.com/marcusng8/Reg-Bank) · [A-Star-Pathfinding-Tutorial](https://github.com/marcusng8/A-Star-Pathfinding-Tutorial) | Data structures (Java) · VHDL hardware · C# pathfinding |
-| [clevertap-flutter](https://github.com/marcusng8/clevertap-flutter) | Flutter SDK contribution |
 
 ### Currently
 
